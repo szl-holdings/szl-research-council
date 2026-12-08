@@ -1,0 +1,25 @@
+{
+  "source": "hf://spaces/SZLHOLDINGS/szl-research-council",
+  "mirrored_at": "2026-12-08",
+  "method": "estate-wire LAP148: HF fs cat -> GitHub contents API, verbatim text mirror",
+  "files": [
+    {
+      "path": "Dockerfile",
+      "bytes": 15
+    },
+    {
+      "path": "README.md",
+      "bytes": 15
+    },
+    {
+      "path": "app.py",
+      "bytes": 15
+    }
+  ],
+  "skipped": [
+    {
+      "path": ".gitattributes",
+      "reason": "HF LFS artifact, not applicable on GitHub"
+    }
+  ]
+}
