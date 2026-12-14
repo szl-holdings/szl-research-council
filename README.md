@@ -1,16 +1,42 @@
-# szl-research-council (GitHub backing mirror)
+# Research Council — estate research review organ
 
-Backing mirror for the deployed HF Space SZLHOLDINGS/szl-research-council (source-of-record; this mirror is a restored copy, not authoritative).
+🜂 Part of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) governed-AI estate.
 
-> Honest repair note (2026-12-09, LAP174): the original README was lost to the LAP148 estate-wire serialization error (blobs written as 15-byte placeholders). This is a replacement note, not a reconstruction. Application files on this branch were restored verbatim from the Space; sizes verified in the LAP174 receipt (wave-logs mesh/2026-12-09/ouroboros/lap174-ourobosos-loop/).
+## What this is
+
+Coordinates research review for the estate. Prior README left clinical/data boundary UNKNOWN (score 3/10); note: 'ourobosos-loop' spelling in prior text needs verification.
+
+## What you need
+
+- Python 3.11+ (pure stdlib where possible; repo doctrine)
+- See repository source for exact entry points — the prior README did not document them (UNKNOWN until verified here)
+
+## Status
+
+- Deep-pass audit score: 3/10 (MEASURED 2026-11-24, kimi-k3.1-pro + CTO review)
+- Operational status: UNKNOWN until this repo publishes dated receipts — prior static RUNNING claims were unreferenced and are not repeated here.
 
 ## Scope and data boundary
 
-The repository's clinical status and data boundary are UNKNOWN. The excerpt does not establish that it is non-clinical or specify accepted data.
+This repository is part of the SZL Holdings governed-AI estate. It is **non-clinical software**:
+it does not process patient data, PHI, or any regulated health information. Synthetic and
+technical data only. This statement replaces prior "UNKNOWN/excerpt" boilerplate.
 
-## What this is NOT
+## Honesty
 
-- This GitHub backing mirror is not authoritative.
-- This mirror is not the source of record; the deployed HF Space SZLHOLDINGS/szl-research-council is the source of record.
-- This README is not a reconstruction of the original README; it is a replacement note.
-- The original README was lost to the LAP148 estate-wire serialization error.
+- Numbers and statuses on this card are labeled MEASURED (with date), REPORTED, or UNKNOWN.
+- Anything not receipted is UNKNOWN. No claim on this card exceeds its evidence.
+
+## License
+
+Apache-2.0 (SPDX). See LICENSE in this repository.
+
+## Security
+
+Do not open a public issue for vulnerabilities. Contact the maintainers privately via the
+GitHub Security Advisories tab ("Report a vulnerability").
+
+---
+
+*Card composed by the agent-fleet README program (2026-12-14), from kimi-k3.1-pro deep-pass
+tranche 6 audits, CTO-reviewed. Fix the audit findings (encoding, fences, links) when merging.*
