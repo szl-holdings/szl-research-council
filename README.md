@@ -16,6 +16,13 @@ Coordinates research review for the estate. Prior README left clinical/data boun
 - Deep-pass audit score: 3/10 (MEASURED 2026-11-24, kimi-k3.1-pro + CTO review)
 - Operational status: UNKNOWN until this repo publishes dated receipts — prior static RUNNING claims were unreferenced and are not repeated here.
 
+
+## Limitations
+
+- This is a minimal honest card composed from the 2026-11-24 deep-pass audit; full documentation (install, configuration, API, tests) is still UNKNOWN and not documented here.
+- Operational status is UNKNOWN until this repository publishes dated receipts; no live claims are made from this card.
+- Entry points and interfaces were not documented by the prior README; verify against source before use.
+
 ## Scope and data boundary
 
 This repository is part of the SZL Holdings governed-AI estate. It is **non-clinical software**:
