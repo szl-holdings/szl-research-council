@@ -29,6 +29,8 @@ jobs:
         run: python -I -B -m unittest discover -s scripts -p "test_repo_hygiene_check.py" -v
       - name: Self-test installed-wheel version contract
         run: python -I -B -m unittest discover -s scripts -p "test_python_version_contract.py" -v
+      - name: Verify publication readiness contract offline
+        run: python -B -m unittest -v test_publication_status
       - name: Repository hygiene check (fail-closed)
         # Skipped only in the template repository itself, whose placeholders are meant to fail.
         # Repositories created from the template have is_template false, so the check runs there.
